@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Checker</title>
+    <link rel="shortcut icon" href="image/favicon.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="container">
+        <div id="left">
+            <img src="image/sch logo.jpeg" alt="" id="logo">
+            <p id="para">INTERNATIONAL COLLEGE ACADEMY</p>
+            <input type="text" name="teacherscomment" id="teacherscomment" placeholder="Teacher's Comment" required oninput="updateComments()">
+            <input type="text" name="principalscomment" id="principalscomment" placeholder="Principal's Comment" required oninput="updateComments()">
+            <form method="post" id="form1">
+                <input type="text" name="fullname" id="fullname" placeholder="fullname" required class="opt" oninput="smarta()">
+                <select name="class" id="cass" required class="opt" onchange="smarta()">
+                    <option value="">--select class--</option>
+                    <option value="SS1">SS 1</option>
+                    <option value="SS2">SS 2</option>
+                    <option value="SS3">SS 3</option>
+                </select><br><br>
+                <table>
+                    <thead id="head">
+                        <td>Subject</td>
+                        <td> Test 1</td>
+                        <td> Test 2</td>
+                        <td>Exam</td>
+                    </thead>
+
+                    <tbody id="body">
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjecta" required class="opt" onchange="smarta()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.S">C.R.S</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1a" id="test1a" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smarta()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2a" id="test2a" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smarta()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="exama" id="exama" placeholder="Exam" required min="0" max="60" class="opt" oninput="smarta()">
+                            </td>
+                            <!-- <td id="row">
+                                <input type="number" name="totala" id="totala" placeholder="Total" required min="0" max="60" class="opt" oninput="smarta()">
+                            </td> -->
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjectb" required class="opt" onchange="smartb()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1b" id="test1b" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smartb()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2b" id="test2b" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smartb()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examb" id="examb" placeholder="Exam" required min="0" max="60" class="opt" oninput="smartb()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjectc" required class="opt" onchange="smartc()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1c" id="test1c" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smartc()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2c" id="test2c" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smartc()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examc" id="examc" placeholder="Exam" required min="0" max="60" class="opt" oninput="smartc()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjectd" required class="opt" onchange="smartd()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.S">C.R.S</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1d" id="test1d" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smartd()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2d" id="test2d" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smartd()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examd" id="examd" placeholder="Exam" required min="0" max="60" class="opt" oninput="smartd()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjecte" required class="opt" onchange="smarte()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1e" id="test1e" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smarte()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2e" id="test2e" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smarte()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="exame" id="exame" placeholder="Exam" required min="0" max="60" class="opt" oninput="smarte()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjectf" required class="opt" onchange="smartf()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1f" id="test1f" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smartf()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2f" id="test2f" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smartf()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examf" id="examf" placeholder="Exam" required min="0" max="60" class="opt" oninput="smartf()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjectg" required class="opt" onchange="smartg()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1g" id="test1g" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smartg()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2g" id="test2g" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smartg()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examg" id="examg" placeholder="Exam" required min="0" max="60" class="opt" oninput="smartg()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjecth" required class="opt" onchange="smarth()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1h" id="test1h" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smarth()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2h" id="test2h" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smarth()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="examh" id="examh" placeholder="Exam" required min="0" max="60" class="opt" oninput="smarth()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td id="row">
+                                <select name="subject" id="subjecti" required class="opt" onchange="smarti()">
+                                    <option value="">--select subject--</option>
+                                    <option value="Mathematics">Mathematics</option>
+                                    <option value="English">English</option>
+                                    <option value="Government">Government</option>
+                                    <option value="Literature">Literature</option>
+                                    <option value="Civic Education">Civic Education</option>
+                                    <option value="Yoruba">Yoruba</option>
+                                    <option value="C.R.s">C.R.s</option>
+                                    <option value="Computer">Computer</option>
+                                    <option value="Economics">Economics</option>
+                                </select>
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test1i" id="test1i" placeholder="Test 1" required min="0" max="20" class="opt" oninput="smarti()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="test2i" id="test2i" placeholder="Test 2" required min="0" max="20" class="opt" oninput="smarti()">
+                            </td>
+
+                            <td id="row">
+                                <input type="number" name="exami" id="exami" placeholder="Exam" required min="0" max="60" class="opt" oninput="smarti()">
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </form>
+        </div>
+
+
+       
+
+        <div id="right">
+            <img src="image/sch logo.jpeg" alt="" id="log">
+            <p id="parag">INTERNATIONAL COLLEGE ACADEMY</p>
+
+            <p class="full">Fullname: <span id="full"></span></p>
+            <p class="clas"> Class:<span id="clas"></span></p>
+                
+             <table border="1" id="table">
+                <thead id="head2">
+                    <th>Subject</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                    <th>Remark</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td id="sub1" class="opt"></td>
+                        <td id="tot1"  class="opt"></td>
+                        <td id="grade1" class="opt"></td>
+                        <td id="remark1" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub2" class="opt"></td>
+                        <td id="tot2" class="opt"></td>
+                        <td id="grade2" class="opt"></td>
+                        <td id="remark2" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub3" class="opt"></td>
+                        <td id="tot3" class="opt"></td>
+                        <td id="grade3" class="opt"></td>
+                        <td id="remark3" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub4" class="opt"></td>
+                        <td id="tot4" class="opt"></td>
+                        <td id="grade4" class="opt"></td>
+                        <td id="remark4" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub5" class="opt"></td>
+                        <td id="tot5" class="opt"></td>
+                        <td id="grade5" class="opt"></td>
+                        <td id="remark5" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub6" class="opt"></td>
+                        <td id="tot6" class="opt"></td>
+                        <td id="grade6" class="opt"></td>
+                        <td id="remark6" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub7" class="opt"></td>
+                        <td id="tot7" class="opt"></td>
+                        <td id="grade7" class="opt"></td>
+                        <td id="remark7" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub8" class="opt"></td>
+                        <td id="tot8" class="opt"></td>
+                        <td id="grade8" class="opt"></td>
+                        <td id="remark8" class="opt"></td>
+                    </tr>
+                    <tr>
+                        <td id="sub9" class="opt"></td>
+                        <td id="tot9" class="opt"></td>
+                        <td id="grade9" class="opt"></td>
+                        <td id="remark9" class="opt"></td>
+                    </tr>
+                </tbody>
+             </table>
+
+             <p id="tComment"><strong>Teacher's Comment:</strong> <span></span></p>
+            <p id="pComment"><strong>Principal's Comment:</strong> <span></span></p>
+            
+            
+        </div>
+        
+    </div>
+
+    <script>
+        // Function to handle teacher/principal comments
+        function updateComments() {
+            document.getElementById("tComment").innerText =
+                document.getElementById("teacherscomment").value;
+            document.getElementById("pComment").innerText =
+                document.getElementById("principalscomment").value;
+        }
+
+        // Main calculation function (for subject A)
+        function smarta() {
+            let fullname = document.getElementById("fullname").value;
+            let cass = document.getElementById("cass").value;
+            let subjecta = document.getElementById("subjecta").value;
+
+            let test1 = Number(document.getElementById("test1a").value) || 0;
+            let test2 = Number(document.getElementById("test2a").value) || 0;
+            let exam = Number(document.getElementById("exama").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("full").innerText = fullname;
+            document.getElementById("clas").innerText = cass;
+            document.getElementById("sub1").innerText = subjecta;
+            document.getElementById("tot1").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade1").innerText = grade;
+            document.getElementById("remark1").innerText = remark;
+        }
+
+        function smartb() {
+            let subjectb = document.getElementById("subjectb").value;
+            let test1 = Number(document.getElementById("test1b").value) || 0;
+            let test2 = Number(document.getElementById("test2b").value) || 0;
+            let exam = Number(document.getElementById("examb").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub2").innerText = subjectb;
+            document.getElementById("tot2").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade2").innerText = grade;
+            document.getElementById("remark2").innerText = remark;
+        }
+
+
+        function smartc() {
+            let subjectc = document.getElementById("subjectc").value;
+            let test1 = Number(document.getElementById("test1c").value) || 0;
+            let test2 = Number(document.getElementById("test2c").value) || 0;
+            let exam = Number(document.getElementById("examc").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub3").innerText = subjectc;
+            document.getElementById("tot3").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade3").innerText = grade;
+            document.getElementById("remark3").innerText = remark;
+        }
+
+        function smartd() {
+            let subjectd = document.getElementById("subjectd").value;
+            let test1 = Number(document.getElementById("test1d").value) || 0;
+            let test2 = Number(document.getElementById("test2d").value) || 0;
+            let exam = Number(document.getElementById("examd").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub4").innerText = subjectd;
+            document.getElementById("tot4").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade4").innerText = grade;
+            document.getElementById("remark4").innerText = remark;
+        }
+
+        function smarte() {
+            let subjecte = document.getElementById("subjecte").value;
+            let test1 = Number(document.getElementById("test1e").value) || 0;
+            let test2 = Number(document.getElementById("test2e").value) || 0;
+            let exam = Number(document.getElementById("exame").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub5").innerText = subjecte;
+            document.getElementById("tot5").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade5").innerText = grade;
+            document.getElementById("remark5").innerText = remark;
+        }
+
+
+        function smartf() {
+            let subjectf = document.getElementById("subjectf").value;
+            let test1 = Number(document.getElementById("test1f").value) || 0;
+            let test2 = Number(document.getElementById("test2f").value) || 0;
+            let exam = Number(document.getElementById("examf").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub6").innerText = subjectf;
+            document.getElementById("tot6").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade6").innerText = grade;
+            document.getElementById("remark6").innerText = remark;
+        }
+
+
+        function smartg() {
+            let subjectg = document.getElementById("subjectg").value;
+            let test1 = Number(document.getElementById("test1g").value) || 0;
+            let test2 = Number(document.getElementById("test2g").value) || 0;
+            let exam = Number(document.getElementById("examg").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub7").innerText = subjectg;
+            document.getElementById("tot7").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade7").innerText = grade;
+            document.getElementById("remark7").innerText = remark;
+        }
+
+
+        function smarth() {
+            let subjecth = document.getElementById("subjecth").value;
+            let test1 = Number(document.getElementById("test1h").value) || 0;
+            let test2 = Number(document.getElementById("test2h").value) || 0;
+            let exam = Number(document.getElementById("examh").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub8").innerText = subjecth;
+            document.getElementById("tot8").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade8").innerText = grade;
+            document.getElementById("remark8").innerText = remark;
+        }
+
+
+        function smarti() {
+            let subjecti = document.getElementById("subjecti").value;
+            let test1 = Number(document.getElementById("test1i").value) || 0;
+            let test2 = Number(document.getElementById("test2i").value) || 0;
+            let exam = Number(document.getElementById("exami").value) || 0;
+            let total = test1 + test2 + exam;
+
+            document.getElementById("sub9").innerText = subjecti;
+            document.getElementById("tot9").innerText = total;
+
+            // Grade logic
+            let grade = "", remark = "";
+            if (total >= 70) { grade = "A"; remark = "Excellent"; }
+            else if (total >= 60) { grade = "B"; remark = "Very Good"; }
+            else if (total >= 50) { grade = "C"; remark = "Good"; }
+            else if (total >= 45) { grade = "D"; remark = "Fair"; }
+            else if (total >= 40) { grade = "E"; remark = "Pass"; }
+            else { grade = "F"; remark = "Fail"; }
+
+            document.getElementById("grade9").innerText = grade;
+            document.getElementById("remark9").innerText = remark;
+        }
+    </script>
+
+    
+
+
+</body>
+</html>
